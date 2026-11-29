@@ -1,50 +1,68 @@
-# 👋 Well, Hello there!
+# V0idpool
 
-## About Me
-Hi, I’m **V0idpool**, I've been programming and developing apps and web apps for over 15 years.🛠️.
-I’m passionate about creating **Discord bots**, **Modding tools**,  and **Game mods**. I enjoy pushing the boundaries of what's possible in the modding and bot development space with innovative projects and tools.
+I'm Ken (V0idpool), solo dev behind [Void Tech Studios](https://voidtechstudios.us/). I've been coding for over 15 years, mostly building Windows desktop tools in C#, game optimizers, modding utilities, web apps, and Discord bots. If something in a game or app annoys me enough, I usually end up writing a tool to fix or automate it.
 
-![](https://github-readme-stats.vercel.app/api?username=V0idpool&theme=monokai&hide_border=false&include_all_commits=true&count_private=false)
----
-
-### Current Projects
-Here are some of the exciting projects I’m working on:
-- **RustForge Sign Painter**: RustForge takes any image, automatically converts it to the closest Rust color palette, or can utilize the new adaptive palette (supports up to 512 colors) and paints it directly onto a sign in-game. It’s perfect for adding custom, high-quality art to your base without spending hours on it.
-- **Rust Optimizer**: Rust Optimizer is a tool designed to help users quickly and easily optimize their Rust game settings. It automates the process of adjusting the game's client.cfg file to improve performance and provide an optimal gaming experience based on your system hardware.
-- **TotK Tools Mod Manager**: A mod manager for *The Legend of Zelda: Tears of the Kingdom*, featuring save editors, Yuzu optimizations, and mod backups.  
-- **VoidWatch Guardian**: A Windows-based watchdog application designed to automatically monitor, restart, restart periodically and manage Discord bot executables or any other application executables.
-- **SoD Tools**: A modding tool for *State of Decay*, enabling easy extraction and management of game files.
+![V0idpool GitHub Stats](https://github-readme-stats.vercel.app/api?username=V0idpool&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
 
 ---
 
-### Skills & Technologies
-- **Programming Languages**: C#, JavaScript, PHP, HTML, CSS... Too many!
-- **Frameworks & Libraries**: Discord.Net, MongoDB, pretty much any framework with docs.
-- **Tools**: Git, VS Code, VS Studio 2022 Preview, Notepad++
-- **Modding Expertise**: Game file extraction, modification, optimization, and backup tools  
+## Main Projects
+
+- [**Ripify**](https://github.com/V0idpool/Ripify) (`C#`)
+  Free, open-source Windows app for downloading audio from Spotify playlists, albums, and tracks via YouTube, pulling YouTube links and album chapters, or searching YouTube directly. Saves clean file names, ID3 tags, and HD album covers, and includes a built-in Audio Studio for waveform trimming, tagging, format conversion, live audio FX, and batch processing.
+
+- [**Overcapped PC Gaming Optimizer**](https://github.com/V0idpool/Overcapped-PC-Gaming-Optimizer) (`C#`) | [overcapped.us](https://overcapped.us/)
+  Built to cut down stutters and get more out of your PC without digging through Windows settings and config files by hand. Supports importing and exporting custom JSON game config profiles.
+
+- [**Flight Deck (BF6 Flight Configurator)**](https://github.com/V0idpool/Flight_Deck-BF6-Flight-Configurator) (`C#`)
+  Open-source config utility for Battlefield 6. Apply BF4 Veteran, BF3, or BF2042 helicopter and jet controls (RT/LT throttle, linear/BF4 stick curves, zero flight assist) and mix-and-match stick layouts without fighting the in-game menus.
+
+- [**OrbKit Quest Completer**](https://github.com/V0idpool/OrbKit-Quest-Completer) (`C#`)
+  Desktop app for completing Discord game and video quests without token scraping, memory patching, or permanent Discord client mods.
+
+- [**RustOptimizer**](https://github.com/V0idpool/RustOptimizer) (`C#`)
+  Automates adjusting Rust's `client.cfg` to squeeze out better performance based on your hardware. (Evolved into Overcapped.)
+
+- [**RustBinder**](https://github.com/V0idpool/RustBinder) (`C#`)
+  Straightforward `keys.cfg` editor for Rust that makes it easy to build, share, and load custom keybinds and console commands.
+
+- [**TotK Tools Mod Manager**](https://github.com/V0idpool/TotK-Tools-Mod-Manager) (`C#`)
+  Early build mod manager for *The Legend of Zelda: Tears of the Kingdom* with Yuzu auto-detection, optimization presets, a save editor, and save/mod backups.
+
+- [**RuneLite Pitch Shifter**](https://github.com/V0idpool/runelite-pitch-shifter) (`Java`)
+  Old School RuneScape plugin for RuneLite that shifts game audio pitch up and down by 15%.
+
+- [**SoD Tools**](https://github.com/V0idpool/SoD_Tools)
+  Modding tool and PAK extractor for *State of Decay* by Undead Labs. One of the first programs I ever wrote.
 
 ---
 
-### Popular Repositories
-- [**TotK Tools Mod Manager**](https://github.com/V0idpool/TotK-Tools-Mod-Manager): Manage *Tears of the Kingdom* mods with ease.
-- [**Rust Optimizer**](https://github.com/V0idpool/RustOptimizer): A tool designed to help users quickly and easily optimize their Rust game settings. It automates the process of adjusting the game's client.cfg file to improve performance and provide an optimal gaming experience based on your system hardware.
-- [**ByteKnight Console**](https://github.com/V0idpool/ByteKnight_Console): Streamlined CLI Discord bot offering advanced moderation tools.  
-- [**VoidWatch Guardian**](https://github.com/V0idpool/VoidWatch_Guardian): A watchdog application to monitor and manage Discord bot executables.
-- [**SoD Tools**](https://github.com/V0idpool/SoD_Tools): A modding tool for *State of Decay*, enabling easy extraction and management of game files.
+## Discord Bots & Utilities
+
+- [**VoidWatch Guardian**](https://github.com/V0idpool/VoidWatch_Guardian) (`C#`)
+  Windows watchdog app that monitors, manages, and automatically restarts Discord bots or any other `.exe` on a schedule or after a crash.
+
+- [**ByteKnight Console**](https://github.com/V0idpool/ByteKnight_Console) (`C#`)
+  Console-based Discord bot built on Discord.Net and MongoDB with moderation commands (mute, ban, warn) and customizable server tools.
+
+- [**ENV Config Tool**](https://github.com/V0idpool/ENV_Config_Tool) (`C#`)
+  Simple utility to load, edit, and save `.env` configuration files (API keys, bot tokens, and settings) for Discord bots or other apps.
 
 ---
 
-### Learning & Goals
-- **Currently Learning**: Advanced AI systems and emotion processing for bots, furthering my Node.js Back-end and Front-End skills, and continuing to advance my learning in .net and C.  
-- **Future Goals**: Expanding ByteKnight AI CORE to include advanced emotional intelligence features, and to make ByteKnight’s AI even smarter and more helpful.
+## What I Build With
+
+- **Languages:** C# (.NET 8 / .NET 10), JavaScript, Node.js, Java, PHP, HTML, CSS
+- **Desktop & Game Tech:** WinForms, custom dark UI controls, Win32 APIs, Steamworks SDK, FFmpeg, yt-dlp, ImageMagick, Unreal Engine, Unity Engine
+- **Reverse Engineering:** Memory scanning, binary/PAK extraction, save & serial decoding, protocol analysis (Cheat Engine, x64dbg, dnSpy, Ghidra, Wireshark, use pretty much everything)
+- **Web & Data:** Express, EJS, Tailwind CSS, MongoDB, Discord.Net, Discord.js
+- **Tools Used:** Visual Studio, VS Code, IntelliJ IDEA, UE5, Unity, Git, IIS, Cloudflare
 
 ---
 
-### Let's Connect
-- **Website**: [https://voidtech.xyz](https://voidtech.xyz/) 
-- **Support My Work**: [Buy Me a Coffee](https://buymeacoffee.com/rustforgedev)
-- **Nexus Mods Profile**: [My Nexus Mods](https://next.nexusmods.com/profile/Voidpool/mods)  
+## Links
 
----
-
-### Fun Fact: I’m building a chaotic empire of bots and mods while sipping coffee ☕.
+- **Website:** [voidtechstudios.us](https://voidtechstudios.us/)
+- **Nexus Mods:** [Voidpool on Nexus Mods](https://next.nexusmods.com/profile/Voidpool/mods)
+- **Discord Server:** [Join Discord](https://discord.gg/tfwf9Qr7rG)
+- **Support My Work:** [Buy Me a Coffee](https://buymeacoffee.com/rustforgedev)
