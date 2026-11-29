@@ -64,5 +64,5 @@ I'm Ken (V0idpool), solo dev behind [Void Tech Studios](https://voidtechstudios.
 
 - **Website:** [voidtechstudios.us](https://voidtechstudios.us/)
 - **Nexus Mods:** [Voidpool on Nexus Mods](https://next.nexusmods.com/profile/Voidpool/mods)
-- **Discord Server:** [Join Discord](https://discord.gg/tfwf9Qr7rG)
+- **Discord Server:** [Join Discord](https://discord.gg/vzB4uaWahM)
 - **Support My Work:** [Buy Me a Coffee](https://buymeacoffee.com/rustforgedev)
